@@ -1,0 +1,36 @@
+{
+  "name": "@automatio-ai/temporal",
+  "version": "0.1.0",
+  "description": "Temporal Activities for Automatio: run agent tasks, search the web, read pages, take screenshots",
+  "keywords": ["temporal", "temporalio", "workflow", "activities", "agent", "web-search", "automatio"],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://github.com/automatio-co/automatio-temporal#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/automatio-co/automatio-temporal.git" },
+  "bugs": "https://github.com/automatio-co/automatio-temporal/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "engines": { "node": ">=20.3" },
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit",
+    "test": "npm run build && node --test test/activities.test.mjs",
+    "test:server": "npm run build && node --test test/server.test.mjs",
+    "example": "npm run build && node example/run.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "peerDependencies": { "@temporalio/activity": "^1.11.0", "@temporalio/common": "^1.11.0" },
+  "devDependencies": {
+    "@temporalio/activity": "^1.28.0",
+    "@temporalio/common": "^1.28.0",
+    "@temporalio/testing": "^1.28.0",
+    "@temporalio/worker": "^1.28.0",
+    "@temporalio/workflow": "^1.28.0",
+    "@types/node": "^22",
+    "typescript": "^5.9.0"
+  }
+}
