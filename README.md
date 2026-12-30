@@ -9,7 +9,7 @@ A task takes from ten seconds to many minutes. Temporal is a good place to wait 
 ## Install
 
 ```bash
-npm install https://github.com/automatio-co/automatio-temporal/releases/download/v0.1.0/automatio-ai-temporal-0.1.0.tgz
+npm install @automatio-ai/temporal
 ```
 
 Create an API key at https://automatio.ai/integrations?tab=api-keys and set it as `AUTOMATIO_API_KEY` where the Worker runs. An account is free to start, with 1,000 credits and no card.
